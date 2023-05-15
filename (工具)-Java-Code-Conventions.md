@@ -1,12 +1,10 @@
 # Table of Contents
 
-- [`markdown-toc` - Generate your Table of Contents](#`markdown-toc`---generate-your-table-of-contents)
+- [編譯規約](#編譯規約)
 
-  - [編譯規約](#編譯規約)
+   - [概述](#概述)
     
-    - [概述](#概述)
-    
-    - [通則](#通則)
+   - [通則](#通則)
     
       - [命名風格](#命名風格)
     
