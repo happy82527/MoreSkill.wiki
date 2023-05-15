@@ -1,5 +1,8 @@
 ## 屬性
 > # hidden 參數
-> ![加入hidden](uploads/434bc0a99985df77174f3a445d9a13d0/加入hidden.png)
+> 加入hidden ![加入hidden](https://github.com/happy82527/MoreSkill/assets/8146645/11226abd-5ea8-444f-b973-7272b29254d4)
 >
-> ![移除hidden](uploads/76dc2e389f90bc20169bfeb15bd8be08/移除hidden.png)
+> 移除hidden ![移除hidden](https://github.com/happy82527/MoreSkill/assets/8146645/f433d828-aa7e-4650-a5c3-5b597449dd8a)
+
+
+
