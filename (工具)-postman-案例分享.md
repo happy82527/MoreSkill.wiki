@@ -3965,14 +3965,15 @@
 <details>
 <summary>登入資訊參數設定</summary>
 
-![image](uploads/c7ed51ce30bc7e7afecbe3d8b00b3c62/image.png)
+![image](https://github.com/happy82527/MoreSkill/assets/8146645/8e6706c6-5436-4952-a813-554bb5668dd8)
 
 </details>
 
 <details>
 <summary>Pre-request Script 用途說明</summary>
 
-![image](uploads/22e22b424a341a322ce10eb7d215ab71/image.png) ![image](uploads/1f08ef9c35c05f37add60851fd04d3ea/image.png)
+![image](https://github.com/happy82527/MoreSkill/assets/8146645/81d1f2f0-5d77-483e-99df-6690ee9883e8)
+![image](https://github.com/happy82527/MoreSkill/assets/8146645/6bd35cd9-98e2-4f9c-a439-43f6a6a67f6e)
 
 ```
 var URL = pm.variables.get("URL");
@@ -4029,7 +4030,7 @@ pm.sendRequest(config, (err, res) => {
 
 - 'pm' object : mean "postman"
 
-  ![image](uploads/e679faddc2b53e029e6fed0c97cc8353/image.png)
+  ![image](https://github.com/happy82527/MoreSkill/assets/8146645/1be1a657-a629-4576-a759-d65399214258)
 
 </details>
 
